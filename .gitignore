@@ -1,0 +1,75 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Virtual environments
+env/
+venv/
+.venv/
+ENV/
+.ENV/
+venv.bak/
+
+# Environment files / secrets
+.env
+.env.*
+secrets.*
+credentials.json
+*.pem
+*.key
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+*.whl
+
+# Tests / coverage
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+
+# IDEs / editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Mypy / linters / caches
+.mypy_cache/
+.pyre/
+.cache/
+.ropeproject/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# PyInstaller
+*.spec
+
+# Optional: compiled C extensions
+*.so
+*.dll
+
+# Data files
+*.parquet
+*.csv
+*.pkl
+*.pickle
+*.feather
+data/*.parquet
+data/*.csv
